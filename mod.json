@@ -1,0 +1,10 @@
+{
+  "name": "mitemidifficulty",
+  "displayName": "Mitemi Difficulty",
+  "author": "[[]lime]Mitemi",
+  "description": "A mod adding new unfair difficulties.",
+  "subtitle": "Difficulty spike go up",
+  "repo": "Mitemi/mitemi-difficulty",
+  "version": "1",
+  "minGameVersion": "147"
+}
